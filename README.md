@@ -4,18 +4,15 @@ A single-page site for Dr. Eli Branscome's counseling practice in Charlotte, NC.
 
 ## What's here
 
-- `index.html`: the whole site (no build step)
-- `img/`: office and portrait photos
-- `functions/_middleware.js`: PIN gate for the private preview (default PIN `8008`)
-- `robots.txt`: keeps the preview out of search engines
+- `public/`: the site itself (`index.html`, photos in `img/`, favicon, robots.txt)
+- `src/worker.js`: Cloudflare Worker that serves `public/` behind a PIN gate (default PIN `8008`)
+- `wrangler.jsonc`: Worker config
 
-## Deploying on Cloudflare Pages
+## Deploying
 
-1. In Cloudflare, go to **Workers & Pages → Create → Pages → Connect to Git** and pick this repo.
-2. Framework preset: **None**. Build command: leave blank. Build output directory: `/`.
-3. Save and Deploy. Every push to `main` redeploys automatically.
+Connected to Cloudflare Workers through Git. Deploy command: `npx wrangler deploy`. Every push to `main` redeploys.
 
 ## Changing or removing the PIN
 
-- **Change it:** in the Pages project go to **Settings → Variables and secrets** and add `SITE_PIN` with the new value. Then redeploy.
-- **Go public:** delete `functions/_middleware.js` and `robots.txt`, then push.
+- **Change it:** in the Worker's **Settings → Variables and secrets**, add `SITE_PIN` with the new value.
+- **Go public:** in `wrangler.jsonc` remove `"main"` and `"run_worker_first"`, delete `src/worker.js` and `public/robots.txt`, then push.

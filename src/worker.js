@@ -1,6 +1,6 @@
-// PIN gate for the preview site. Runs on Cloudflare Pages before every request.
-// The PIN can be changed without a code edit by setting a SITE_PIN environment
-// variable in the Cloudflare Pages project settings.
+// Cloudflare Worker: serves the site from ./public behind a PIN gate.
+// Change the PIN without a code edit by adding a SITE_PIN variable
+// in the Worker's Settings -> Variables and secrets.
 
 const COOKIE = "eli_preview";
 const MAX_AGE = 60 * 60 * 24 * 30; // stay unlocked for 30 days
@@ -55,30 +55,31 @@ ${error ? '<p class="err">That PIN didn\'t match. Try again.</p>' : ""}
   });
 }
 
-export async function onRequest(context) {
-  const { request, env, next } = context;
-  const pin = String(env.SITE_PIN || "8008");
-  const expected = await token(pin);
-  const url = new URL(request.url);
+export default {
+  async fetch(request, env) {
+    const pin = String(env.SITE_PIN || "8008");
+    const expected = await token(pin);
+    const url = new URL(request.url);
 
-  if (url.pathname === "/__unlock" && request.method === "POST") {
-    const form = await request.formData();
-    if (String(form.get("pin") || "").trim() !== pin) return pinPage(true);
-    return new Response(null, {
-      status: 303,
-      headers: {
-        Location: "/",
-        "Set-Cookie": `${COOKIE}=${expected}; Path=/; Max-Age=${MAX_AGE}; HttpOnly; Secure; SameSite=Lax`,
-      },
-    });
-  }
+    if (url.pathname === "/__unlock" && request.method === "POST") {
+      const form = await request.formData();
+      if (String(form.get("pin") || "").trim() !== pin) return pinPage(true);
+      return new Response(null, {
+        status: 303,
+        headers: {
+          Location: "/",
+          "Set-Cookie": `${COOKIE}=${expected}; Path=/; Max-Age=${MAX_AGE}; HttpOnly; Secure; SameSite=Lax`,
+        },
+      });
+    }
 
-  if (readCookie(request, COOKIE) === expected) {
-    const res = await next();
-    const out = new Response(res.body, res);
-    out.headers.set("X-Robots-Tag", "noindex");
-    return out;
-  }
+    if (readCookie(request, COOKIE) === expected) {
+      const res = await env.ASSETS.fetch(request);
+      const out = new Response(res.body, res);
+      out.headers.set("X-Robots-Tag", "noindex");
+      return out;
+    }
 
-  return pinPage(false);
-}
+    return pinPage(false);
+  },
+};
