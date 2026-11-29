@@ -3,221 +3,405 @@
 <head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
-<title>Dr. Eli Branscome — Counseling in Charlotte</title>
-<meta name="description" content="Counseling with Dr. Eli Branscome in Charlotte, NC. In person on Baxter Street or online. In-network with BCBS, Aetna & UnitedHealthcare.">
+<title>Dr. Eli Branscome — Counseling in Charlotte, NC</title>
+<meta name="description" content="Counseling with Dr. Eli Branscome in Charlotte, NC. In person on Baxter Street or online. In-network with BCBS, Aetna &amp; UnitedHealthcare.">
 <meta property="og:title" content="Dr. Eli Branscome — Counseling in Charlotte">
-<meta property="og:description" content="Counseling with Dr. Eli Branscome in Charlotte, NC. In person on Baxter Street or online. In-network with BCBS, Aetna & UnitedHealthcare.">
+<meta property="og:description" content="A calm room, good art on the walls, and someone who has spent decades listening.">
 <meta property="og:image" content="/img/blue-sofa.webp">
 <meta name="theme-color" content="#1E2A3A">
 <link rel="icon" href="/favicon.svg" type="image/svg+xml">
+<link rel="preload" as="image" href="/img/eli-portrait.webp">
 <link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
 <link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@0,500;0,600;1,500&family=Manrope:wght@400;500;600&display=swap" rel="stylesheet">
+<script type="application/ld+json">
+{"@context":"https://schema.org","@type":"MedicalBusiness","name":"Eli Branscome Counseling","telephone":"+1-704-661-1429","email":"eli@elibranscome.com","url":"https://elibranscome.com","address":{"@type":"PostalAddress","streetAddress":"1300 Baxter Street #251","addressLocality":"Charlotte","addressRegion":"NC","postalCode":"28204","addressCountry":"US"}}
+</script>
 <style>
-body{margin:0;background:#F4EFE6}
-html{scroll-behavior:smooth}
-a{color:#1E2A3A}a:hover{color:#7A5624}
-.btn{transition:background .2s ease}.btn:hover{background:#2F4A6D !important;color:#F4EFE6 !important}
-.ghost{transition:all .2s ease}.ghost:hover{background:#1E2A3A !important;color:#F4EFE6 !important}
-.ph{transition:transform .6s ease}.ph:hover{transform:scale(1.03)}
-input:focus,textarea:focus{outline:2px solid #2F4A6D;outline-offset:1px}
+:root{--ground:#F4EFE6;--sand:#EAE3D6;--line:#DCD3C4;--stone:#BFB29E;--ink:#1E2A3A;--sofa:#2F4A6D;--brass:#A97C3A;--brass-dk:#7A5624;--text:#3A3F47;--muted:#6B6258;--serif:'Cormorant Garamond',Georgia,serif}
+*{box-sizing:border-box}
+html{scroll-behavior:smooth;scroll-padding-top:88px}
+body{margin:0;background:var(--ground);color:var(--text);font-family:Manrope,system-ui,sans-serif;font-size:17px;line-height:1.7;-webkit-font-smoothing:antialiased}
+img{display:block;max-width:100%}
+a{color:var(--ink)}a:hover{color:var(--brass-dk)}
+:focus-visible{outline:2px solid var(--sofa);outline-offset:3px;border-radius:4px}
+.skip{position:absolute;left:-9999px}.skip:focus{left:16px;top:12px;z-index:100;background:#fff;padding:10px 16px}
+.wrap{max-width:1160px;margin:0 auto;padding:0 32px}
+.eyebrow{margin:0;font-size:12px;letter-spacing:.24em;text-transform:uppercase;color:var(--brass-dk);font-weight:600}
+h1,h2,h3{font-family:var(--serif);font-weight:500;color:var(--ink);margin:0;line-height:1.08}
+h1{font-size:clamp(42px,6vw,78px);line-height:1.02}
+h2{font-size:clamp(34px,4vw,52px)}
+h3{font-size:26px;font-weight:600}
+p{margin:0}
+.btn{display:inline-flex;align-items:center;justify-content:center;gap:8px;min-height:48px;padding:0 26px;border-radius:999px;font-weight:600;font-size:16px;text-decoration:none;background:var(--ink);color:var(--ground);border:1.5px solid var(--ink);transition:background .2s,color .2s,border-color .2s;cursor:pointer;font-family:inherit}
+.btn:hover{background:var(--sofa);border-color:var(--sofa);color:var(--ground)}
+.btn.ghost{background:transparent;color:var(--ink)}.btn.ghost:hover{background:var(--ink);color:var(--ground)}
+.btn.light{background:var(--ground);color:var(--ink);border-color:var(--ground)}.btn.light:hover{background:#fff;color:var(--ink)}
+.btn svg{width:18px;height:18px;flex:none}
+section{padding:112px 0}
+.sand{background:var(--sand)}
+.split{display:flex;flex-wrap:wrap;gap:64px;align-items:center}
+.split>*{flex:1 1 420px;min-width:0}
+.stack{display:flex;flex-direction:column;gap:22px}
+.head-row{display:flex;flex-wrap:wrap;gap:24px 48px;justify-content:space-between;align-items:flex-end;margin-bottom:48px}
+.head-row>div{flex:1 1 460px}.head-row>p{flex:1 1 340px}
+.photo{overflow:hidden;border-radius:8px;background:var(--line)}
+.photo img{width:100%;height:100%;object-fit:cover;transition:transform .8s ease}
+.photo:hover img{transform:scale(1.03)}
+
+/* header */
+header{position:sticky;top:0;z-index:50;background:rgba(244,239,230,.94);backdrop-filter:blur(10px);-webkit-backdrop-filter:blur(10px);border-bottom:1px solid var(--line)}
+header .wrap{display:flex;align-items:center;justify-content:space-between;gap:20px;min-height:76px}
+.brand{text-decoration:none;display:flex;flex-direction:column;line-height:1.2}
+.brand b{font-family:var(--serif);font-size:27px;font-weight:600;color:var(--ink)}
+.brand span{font-size:11px;letter-spacing:.22em;text-transform:uppercase;color:var(--muted)}
+nav{display:flex;align-items:center;gap:26px;font-size:15px;font-weight:500}
+nav a.link{text-decoration:none}
+
+/* hero */
+.hero{padding:80px 0 104px}
+.hero .lead{font-size:19px;max-width:520px}
+.ctas{display:flex;flex-wrap:wrap;gap:12px;margin-top:6px}
+.reassure{display:flex;flex-wrap:wrap;gap:8px 20px;font-size:14px;color:var(--muted)}
+.reassure span{display:inline-flex;align-items:center;gap:7px}
+.reassure svg{width:16px;height:16px;color:var(--brass-dk)}
+.arch{max-width:470px;margin:0 auto;padding:12px;border:1px solid var(--stone);border-radius:240px 240px 10px 10px;width:100%}
+.arch img{width:100%;height:auto;aspect-ratio:4/5;object-fit:cover;object-position:34% 28%;border-radius:228px 228px 6px 6px}
+
+/* quote band */
+.band{background:var(--ink);color:#E9E2D5;padding:64px 0}
+.band .wrap{display:flex;flex-wrap:wrap;gap:32px 56px;align-items:center}
+.band blockquote{margin:0;flex:1 1 520px;font-family:var(--serif);font-style:italic;font-size:clamp(26px,3vw,38px);line-height:1.3;color:var(--ground)}
+.band p{flex:1 1 300px;font-size:16px}
+
+/* about */
+.about-photos{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));grid-template-rows:repeat(2,minmax(0,1fr));gap:16px;height:520px}
+.about-photos .tall{grid-row:span 2}
+.cred{font-size:15px;color:var(--muted);border-top:1px solid var(--line);padding-top:18px}
+
+/* approach */
+.cards{display:grid;grid-template-columns:repeat(5,minmax(0,1fr));gap:16px}
+.card{background:var(--ground);border-radius:8px;padding:28px 24px;display:flex;flex-direction:column;gap:10px}
+.card .num{font-family:var(--serif);font-size:38px;color:var(--brass);line-height:1}
+.card h3{font-size:24px}
+.topics{margin-top:44px}
+.topics p{font-size:14px;font-weight:600;color:var(--ink);margin-bottom:14px}
+.chips{display:flex;flex-wrap:wrap;gap:10px;font-size:15px}
+.chips span{border:1px solid var(--stone);border-radius:999px;padding:7px 16px}
+
+/* steps */
+.steps{list-style:none;margin:0;padding:0;display:flex;flex-direction:column;gap:0}
+.steps li{display:flex;gap:22px;padding:26px 0;border-top:1px solid var(--line)}
+.steps li:last-child{border-bottom:1px solid var(--line)}
+.steps .n{flex:none;width:44px;height:44px;border-radius:50%;border:1px solid var(--brass);color:var(--brass-dk);display:flex;align-items:center;justify-content:center;font-family:var(--serif);font-size:22px;font-weight:600}
+.steps h3{font-size:24px;margin-bottom:6px}
+.steps p{font-size:16px}
+.hourglass{height:620px}
+
+/* office */
+.office-grid{display:grid;grid-template-columns:repeat(5,minmax(0,1fr));gap:16px;height:560px}
+.office-grid .big{grid-column:span 3}.office-grid .side{grid-column:span 2}
+
+/* sessions */
+.trio{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:40px}
+.trio>div{border-top:1px solid var(--ink);padding-top:24px;display:flex;flex-direction:column;gap:12px}
+.trio p{font-size:16px}
+.trio a{font-size:15px;font-weight:600}
+
+/* faq */
+.faq{max-width:820px}
+details{border-bottom:1px solid var(--line)}
+details:first-of-type{border-top:1px solid var(--line)}
+summary{list-style:none;cursor:pointer;display:flex;justify-content:space-between;align-items:center;gap:20px;padding:24px 0;font-family:var(--serif);font-size:25px;font-weight:600;color:var(--ink)}
+summary::-webkit-details-marker{display:none}
+summary .pm{flex:none;width:32px;height:32px;border-radius:50%;border:1px solid var(--stone);position:relative;transition:transform .3s}
+summary .pm::before,summary .pm::after{content:"";position:absolute;left:50%;top:50%;width:12px;height:1.5px;background:var(--ink);transform:translate(-50%,-50%)}
+summary .pm::after{transform:translate(-50%,-50%) rotate(90deg);transition:opacity .3s}
+details[open] .pm::after{opacity:0}
+details .ans{padding:0 56px 26px 0;font-size:16px}
+
+/* speaking */
+.speak{background:var(--sofa);color:#E9E2D5}
+.speak h2{color:var(--ground)}.speak .eyebrow{color:#E2C796}
+.speak .lists{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:32px;font-size:15px;line-height:1.5}
+.speak ul{list-style:none;margin:0;padding:0;display:flex;flex-direction:column;gap:10px}
+.speak .lists b{display:block;color:var(--ground);margin-bottom:14px}
+.speak a{color:var(--ground);font-weight:600;font-size:15px}
+
+/* contact */
+.contact-photo{height:240px;margin-top:10px}
+.direct{display:flex;flex-direction:column;gap:12px;font-size:17px}
+.direct a{font-weight:600;text-decoration:none;display:inline-flex;align-items:center;gap:10px}
+.direct svg{width:18px;height:18px;color:var(--brass-dk)}
+form{background:#FBF8F2;border:1px solid var(--line);border-radius:12px;padding:36px;display:flex;flex-direction:column;gap:8px}
+form h3{font-size:28px;margin-bottom:4px}
+form .sub{font-size:15px;color:var(--muted);margin-bottom:14px}
+label{font-size:14px;font-weight:600;color:var(--ink);margin-top:10px}
+input,textarea{font:inherit;font-size:16px;padding:13px 16px;border:1px solid var(--stone);border-radius:8px;background:#fff;width:100%;color:var(--text)}
+input:focus,textarea:focus{outline:2px solid var(--sofa);outline-offset:1px;border-color:transparent}
+.pref{display:flex;flex-wrap:wrap;gap:8px;margin-top:2px}
+.pref label{margin:0;font-weight:500;font-size:15px;border:1px solid var(--stone);border-radius:999px;padding:8px 16px;cursor:pointer;color:var(--text)}
+.pref input{position:absolute;opacity:0;width:1px;height:1px}
+.pref input:checked+span{color:var(--ground)}
+.pref label:has(input:checked){background:var(--ink);border-color:var(--ink);color:var(--ground)}
+.pref label:has(input:focus-visible){outline:2px solid var(--sofa);outline-offset:2px}
+form .btn{margin-top:18px;width:100%}
+.fine{font-size:13px;color:var(--muted);line-height:1.5;margin-top:8px}
+
+footer{background:var(--ink);color:#C9C0B1;font-size:14px}
+footer .wrap{display:flex;flex-wrap:wrap;gap:20px 32px;justify-content:space-between;align-items:center;padding-top:44px;padding-bottom:44px}
+footer a{color:#E9E2D5}
+footer .links{display:flex;gap:24px;flex-wrap:wrap}
+
+/* mobile action bar */
+.mbar{display:none}
+
+@media (max-width:1000px){
+  .cards{grid-template-columns:repeat(2,minmax(0,1fr))}
+  .cards .card:last-child{grid-column:span 2}
+  nav a.link{display:none}
+}
+@media (max-width:760px){
+  body{font-size:16px;padding-bottom:84px}
+  .wrap{padding:0 22px}
+  section{padding:76px 0}
+  .hero{padding:44px 0 72px}
+  .split{gap:44px}
+  header .wrap{min-height:64px}
+  .brand b{font-size:23px}
+  nav .btn{display:none}
+  .hero .arch{order:-1;max-width:230px}
+  .hero .split{gap:32px}
+  .about-photos{height:420px}
+  .hourglass{height:360px}
+  .office-grid{grid-template-columns:1fr;height:auto}
+  .office-grid .big,.office-grid .side{grid-column:auto;height:300px}
+  .trio{grid-template-columns:1fr;gap:32px}
+  .speak .lists{grid-template-columns:1fr}
+  .cards{grid-template-columns:1fr}.cards .card:last-child{grid-column:auto}
+  .card{flex-direction:row;align-items:center;gap:18px;padding:20px 22px}
+  .card .num{width:40px;font-size:32px}
+  summary{font-size:22px}
+  details .ans{padding-right:0}
+  form{padding:26px 22px}
+  .mbar{display:grid;grid-template-columns:1fr 1fr;gap:10px;position:fixed;left:0;right:0;bottom:0;z-index:60;padding:12px 14px calc(12px + env(safe-area-inset-bottom));background:rgba(244,239,230,.96);backdrop-filter:blur(10px);-webkit-backdrop-filter:blur(10px);border-top:1px solid var(--line)}
+  .mbar .btn{width:100%;padding:0 12px}
+}
+@media (prefers-reduced-motion:reduce){*{transition:none!important;scroll-behavior:auto!important}}
 </style>
 </head>
 <body>
-<div style="font-family: Manrope, system-ui, sans-serif; color: #3A3F47; background: #F4EFE6; min-height: 100vh">
+<a class="skip" href="#main">Skip to content</a>
 
-<header style="border-bottom: 1px solid #DCD3C4; background: #F4EFE6">
-<nav style="max-width: 1160px; margin: 0 auto; padding: 18px 32px; display: flex; flex-wrap: wrap; align-items: center; justify-content: space-between; gap: 16px">
-<a href="#top" style="text-decoration: none; display: flex; flex-direction: column">
-<span style="font-family: 'Cormorant Garamond', serif; font-size: 28px; font-weight: 600; color: #1E2A3A; letter-spacing: 0.01em">Eli Branscome</span>
-<span style="font-size: 11px; letter-spacing: 0.22em; text-transform: uppercase; color: #6B6258">Counseling · Charlotte, NC</span>
-</a>
-<div style="display: flex; flex-wrap: wrap; align-items: center; gap: 26px; font-size: 15px; font-weight: 500">
-<a href="#about" style="text-decoration: none">About</a>
-<a href="#approach" style="text-decoration: none">Approach</a>
-<a href="#the-room" style="text-decoration: none">The office</a>
-<a href="#sessions" style="text-decoration: none">Sessions &amp; insurance</a>
-<a href="#speaking" style="text-decoration: none">Speaking</a>
-<a href="https://elibranscome.com/m/bookings" class="btn" style="text-decoration: none; background: #1E2A3A; color: #F4EFE6; padding: 12px 22px; border-radius: 999px">Book a session</a>
-</div>
+<header>
+<div class="wrap">
+<a class="brand" href="#top"><b>Eli Branscome</b><span>Counseling · Charlotte, NC</span></a>
+<nav aria-label="Main">
+<a class="link" href="#about">About</a>
+<a class="link" href="#approach">Approach</a>
+<a class="link" href="#the-office">The office</a>
+<a class="link" href="#sessions">Sessions</a>
+<a class="link" href="#faq">FAQ</a>
+<a class="btn" href="https://elibranscome.com/m/bookings">Book a session</a>
 </nav>
+</div>
 </header>
 
-<section id="top" style="max-width: 1160px; margin: 0 auto; padding: 80px 32px 96px; display: flex; flex-wrap: wrap; gap: 64px; align-items: center">
-<div style="flex: 1 1 460px; min-width: 0; display: flex; flex-direction: column; gap: 28px">
-<p style="margin: 0; font-size: 12px; letter-spacing: 0.24em; text-transform: uppercase; color: #7A5624; font-weight: 600">Dr. Eli Branscome · Counselor</p>
-<h1 style="margin: 0; font-family: 'Cormorant Garamond', serif; font-weight: 500; font-size: clamp(44px, 6vw, 76px); line-height: 1.02; color: #1E2A3A">You can design, create, <em style="color: #2F4A6D">&amp; enjoy</em> a rewarding life.</h1>
-<p style="margin: 0; font-size: 19px; line-height: 1.65; max-width: 520px">A calm room, good art on the walls, and someone who has spent decades listening. Come as you are. We'll make sense of it together.</p>
-<div style="display: flex; flex-wrap: wrap; gap: 14px; margin-top: 8px">
-<a href="https://elibranscome.com/m/bookings" class="btn" style="text-decoration: none; background: #1E2A3A; color: #F4EFE6; padding: 16px 28px; border-radius: 999px; font-weight: 600; font-size: 16px">See open times</a>
-<a href="tel:7046611429" class="ghost" style="text-decoration: none; border: 1.5px solid #1E2A3A; color: #1E2A3A; padding: 15px 26px; border-radius: 999px; font-weight: 600; font-size: 16px">Call (704) 661-1429</a>
+<main id="main">
+
+<section class="hero" id="top">
+<div class="wrap split">
+<div class="stack">
+<p class="eyebrow">Dr. Eli Branscome · Counselor</p>
+<h1>You can design, create, <em style="color:var(--sofa)">&amp; enjoy</em> a rewarding life.</h1>
+<p class="lead">A calm room, good art on the walls, and someone who has spent decades listening. Come as you are. We'll make sense of it together.</p>
+<div class="ctas">
+<a class="btn" href="https://elibranscome.com/m/bookings">See open times</a>
+<a class="btn ghost" href="tel:7046611429"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" aria-hidden="true"><path d="M5 4h4l2 5-2.5 1.5a11 11 0 0 0 5 5L15 13l5 2v4a2 2 0 0 1-2 2A16 16 0 0 1 3 6a2 2 0 0 1 2-2"/></svg>(704) 661-1429</a>
 </div>
-<p style="margin: 0; font-size: 14px; color: #6B6258">In person on Baxter Street or online · BCBS, Aetna &amp; UnitedHealthcare in-network</p>
+<div class="reassure">
+<span><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true"><path d="M5 12l5 5L20 7"/></svg>In person or online</span>
+<span><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true"><path d="M5 12l5 5L20 7"/></svg>BCBS, Aetna &amp; UnitedHealthcare</span>
+<span><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true"><path d="M5 12l5 5L20 7"/></svg>Book online, any time</span>
 </div>
-<div style="flex: 1 1 380px; min-width: 0; max-width: 480px; margin: 0 auto; padding: 12px; border: 1px solid #BFB29E; border-radius: 240px 240px 10px 10px; box-sizing: border-box">
-<img src="/img/eli-portrait.webp" alt="Dr. Eli Branscome smiling, in a blue blazer" style="display: block; width: 100%; aspect-ratio: 4 / 5; object-fit: cover; object-position: 34% 30%; border-radius: 228px 228px 6px 6px">
+</div>
+<div class="arch">
+<img src="/img/eli-portrait.webp" width="1209" height="605" alt="Dr. Eli Branscome smiling, in a blue blazer and patterned tie" fetchpriority="high">
+</div>
 </div>
 </section>
 
-<section style="background: #1E2A3A; color: #E9E2D5">
-<div style="max-width: 1160px; margin: 0 auto; padding: 64px 32px; display: flex; flex-wrap: wrap; gap: 40px; align-items: center; justify-content: space-between">
-<p style="margin: 0; flex: 1 1 520px; font-family: 'Cormorant Garamond', serif; font-size: clamp(26px, 3vw, 38px); line-height: 1.3; font-style: italic; color: #F4EFE6">"Counselors are like shoes. They serve the same purpose, but you need a good fit."</p>
-<p style="margin: 0; flex: 1 1 300px; font-size: 16px; line-height: 1.7">Reaching out isn't a commitment. Send a note or call, ask your questions, and decide for yourself whether it feels right.</p>
+<div class="band">
+<div class="wrap">
+<blockquote>"Counselors are like shoes. They serve the same purpose, but you need a good fit."</blockquote>
+<p>Reaching out isn't a commitment. Call or send a note, ask your questions, and decide for yourself whether it feels right.</p>
+</div>
+</div>
+
+<section id="about">
+<div class="wrap split">
+<div class="about-photos">
+<div class="photo tall"><img loading="lazy" src="/img/blue-sofa.webp" width="1209" height="1398" alt="The navy leather sofa and a wooden stool in Eli's sunlit office"></div>
+<div class="photo"><img loading="lazy" src="/img/rabbit-books.webp" width="883" height="907" alt="A small iron rabbit figurine perched on a stack of books" style="object-position:55% 30%"></div>
+<div class="photo"><img loading="lazy" src="/img/glass-globes.webp" width="1209" height="605" alt="Two hand-blown glass globes on a glass side table" style="object-position:42% 55%"></div>
+</div>
+<div class="stack">
+<p class="eyebrow">About Eli</p>
+<h2>Decades of listening, then a license to do it properly.</h2>
+<p>For years, people brought Eli their private stories. Over time he realized they wanted more than a good listener — they wanted help making sense of it all. So he made it his work.</p>
+<p>He'll gently help you notice the "but" reasons that keep you from acting in your own best interest, and help you set them down. And if someone calls you selfish for changing your life, he'll ask a good question: do they want your time, your talent, or your money?</p>
+<p class="cred">[CREDENTIALS — degree, license type &amp; number]</p>
+</div>
 </div>
 </section>
 
-<section id="about" style="max-width: 1160px; margin: 0 auto; padding: 112px 32px; display: flex; flex-wrap: wrap; gap: 64px; align-items: center">
-<div style="flex: 1 1 420px; min-width: 0; display: grid; grid-template-columns: repeat(2, minmax(0, 1fr)); gap: 16px">
-<div style="grid-row: span 2; overflow: hidden; border-radius: 8px"><img loading="lazy" class="ph" src="/img/blue-sofa.webp" alt="A navy leather sofa and wooden stool in Eli's sunlit office" style="display: block; width: 100%; height: 100%; min-height: 440px; object-fit: cover"></div>
-<div style="overflow: hidden; border-radius: 8px"><img loading="lazy" class="ph" src="/img/hourglass.webp" alt="A carved wooden hourglass on Eli's desk" style="display: block; width: 100%; height: 100%; min-height: 212px; object-fit: cover"></div>
-<div style="overflow: hidden; border-radius: 8px"><img loading="lazy" class="ph" src="/img/glass-globes.webp" alt="Two art-glass globes on a glass side table" style="display: block; width: 100%; height: 100%; min-height: 212px; object-fit: cover"></div>
+<section class="sand" id="approach">
+<div class="wrap">
+<div class="head-row">
+<div class="stack" style="gap:16px"><p class="eyebrow">How counseling works here</p><h2>A little renovation for the inner life.</h2></div>
+<p>Counseling is about loosening the rules that restrict your joy and helping you be who you are. Eli describes the work like this:</p>
 </div>
-<div style="flex: 1 1 440px; min-width: 0; display: flex; flex-direction: column; gap: 22px">
-<p style="margin: 0; font-size: 12px; letter-spacing: 0.24em; text-transform: uppercase; color: #7A5624; font-weight: 600">About Eli</p>
-<h2 style="margin: 0; font-family: 'Cormorant Garamond', serif; font-weight: 500; font-size: clamp(36px, 4vw, 52px); line-height: 1.1; color: #1E2A3A">Decades of listening, then a license to do it properly.</h2>
-<p style="margin: 0; font-size: 17px; line-height: 1.75">For years, people brought Eli their private stories. Over time he realized they wanted more than a good listener — they wanted help making sense of it all. So he made it his work.</p>
-<p style="margin: 0; font-size: 17px; line-height: 1.75">He'll gently help you notice the "but" reasons that keep you from acting in your own best interest, and help you set them down. And if someone calls you selfish for changing your life, he'll ask a good question: do they want your time, your talent, or your money?</p>
-<p style="margin: 0; font-size: 15px; color: #6B6258">[CREDENTIALS — e.g. PhD, LCMHC · license no.]</p>
+<div class="cards">
+<div class="card"><span class="num">I</span><h3>Mood Remodeling</h3></div>
+<div class="card"><span class="num">II</span><h3>Attitude Architecture</h3></div>
+<div class="card"><span class="num">III</span><h3>Relationship Renegotiation</h3></div>
+<div class="card"><span class="num">IV</span><h3>Balancing the Emotional Checkbook</h3></div>
+<div class="card"><span class="num">V</span><h3>Emotional Downsizing</h3></div>
 </div>
-</section>
-
-<section id="approach" style="background: #EAE3D6">
-<div style="max-width: 1160px; margin: 0 auto; padding: 104px 32px; display: flex; flex-direction: column; gap: 48px">
-<div style="display: flex; flex-wrap: wrap; gap: 32px; justify-content: space-between; align-items: flex-end">
-<div style="flex: 1 1 480px; display: flex; flex-direction: column; gap: 16px">
-<p style="margin: 0; font-size: 12px; letter-spacing: 0.24em; text-transform: uppercase; color: #7A5624; font-weight: 600">How counseling works here</p>
-<h2 style="margin: 0; font-family: 'Cormorant Garamond', serif; font-weight: 500; font-size: clamp(36px, 4vw, 52px); line-height: 1.1; color: #1E2A3A">A little renovation for the inner life.</h2>
-</div>
-<p style="margin: 0; flex: 1 1 360px; font-size: 16px; line-height: 1.7">Counseling is about loosening the rules that restrict your joy and helping you be who you are. Eli describes the work like this:</p>
-</div>
-<div style="display: flex; flex-wrap: wrap; gap: 20px">
-<div style="flex: 1 1 170px; background: #F4EFE6; border-radius: 8px; padding: 28px; display: flex; flex-direction: column; gap: 10px"><span style="font-family: 'Cormorant Garamond', serif; font-size: 40px; color: #A97C3A; line-height: 1">I</span><h3 style="margin: 0; font-family: 'Cormorant Garamond', serif; font-size: 26px; font-weight: 600; color: #1E2A3A">Mood Remodeling</h3></div>
-<div style="flex: 1 1 170px; background: #F4EFE6; border-radius: 8px; padding: 28px; display: flex; flex-direction: column; gap: 10px"><span style="font-family: 'Cormorant Garamond', serif; font-size: 40px; color: #A97C3A; line-height: 1">II</span><h3 style="margin: 0; font-family: 'Cormorant Garamond', serif; font-size: 26px; font-weight: 600; color: #1E2A3A">Attitude Architecture</h3></div>
-<div style="flex: 1 1 170px; background: #F4EFE6; border-radius: 8px; padding: 28px; display: flex; flex-direction: column; gap: 10px"><span style="font-family: 'Cormorant Garamond', serif; font-size: 40px; color: #A97C3A; line-height: 1">III</span><h3 style="margin: 0; font-family: 'Cormorant Garamond', serif; font-size: 26px; font-weight: 600; color: #1E2A3A">Relationship Renegotiation</h3></div>
-<div style="flex: 1 1 170px; background: #F4EFE6; border-radius: 8px; padding: 28px; display: flex; flex-direction: column; gap: 10px"><span style="font-family: 'Cormorant Garamond', serif; font-size: 40px; color: #A97C3A; line-height: 1">IV</span><h3 style="margin: 0; font-family: 'Cormorant Garamond', serif; font-size: 26px; font-weight: 600; color: #1E2A3A">Balancing the Emotional Checkbook</h3></div>
-<div style="flex: 1 1 170px; background: #F4EFE6; border-radius: 8px; padding: 28px; display: flex; flex-direction: column; gap: 10px"><span style="font-family: 'Cormorant Garamond', serif; font-size: 40px; color: #A97C3A; line-height: 1">V</span><h3 style="margin: 0; font-family: 'Cormorant Garamond', serif; font-size: 26px; font-weight: 600; color: #1E2A3A">Emotional Downsizing</h3></div>
-</div>
-<div style="display: flex; flex-direction: column; gap: 16px">
-<p style="margin: 0; font-size: 14px; font-weight: 600; color: #1E2A3A">People often come to talk about</p>
-<div style="display: flex; flex-wrap: wrap; gap: 10px; font-size: 15px">
-<span style="border: 1px solid #BFB29E; border-radius: 999px; padding: 8px 16px">Anxiety</span>
-<span style="border: 1px solid #BFB29E; border-radius: 999px; padding: 8px 16px">Addiction &amp; recovery</span>
-<span style="border: 1px solid #BFB29E; border-radius: 999px; padding: 8px 16px">Relationships</span>
-<span style="border: 1px solid #BFB29E; border-radius: 999px; padding: 8px 16px">Family</span>
-<span style="border: 1px solid #BFB29E; border-radius: 999px; padding: 8px 16px">Boundaries</span>
-<span style="border: 1px solid #BFB29E; border-radius: 999px; padding: 8px 16px">Identity &amp; LGBTQ+ life</span>
-<span style="border: 1px solid #BFB29E; border-radius: 999px; padding: 8px 16px">Career</span>
-<span style="border: 1px solid #BFB29E; border-radius: 999px; padding: 8px 16px">Men's issues</span>
-<span style="border: 1px solid #BFB29E; border-radius: 999px; padding: 8px 16px">Childhood trauma</span>
-<span style="border: 1px solid #BFB29E; border-radius: 999px; padding: 8px 16px">Resilience &amp; growth</span>
-<span style="border: 1px solid #BFB29E; border-radius: 999px; padding: 8px 16px">Meditation &amp; self-awareness</span>
+<div class="topics">
+<p>People often come to talk about</p>
+<div class="chips">
+<span>Anxiety</span><span>Addiction &amp; recovery</span><span>Relationships</span><span>Family</span><span>Boundaries</span><span>Identity &amp; LGBTQ+ life</span><span>Career</span><span>Men's issues</span><span>Childhood trauma</span><span>Resilience &amp; growth</span><span>Meditation &amp; self-awareness</span>
 </div>
 </div>
 </div>
 </section>
 
-<section id="the-room" style="max-width: 1160px; margin: 0 auto; padding: 112px 32px; display: flex; flex-direction: column; gap: 40px">
-<div style="display: flex; flex-wrap: wrap; gap: 32px; justify-content: space-between; align-items: flex-end">
-<div style="flex: 1 1 480px; display: flex; flex-direction: column; gap: 16px">
-<p style="margin: 0; font-size: 12px; letter-spacing: 0.24em; text-transform: uppercase; color: #7A5624; font-weight: 600">The office</p>
-<h2 style="margin: 0; font-family: 'Cormorant Garamond', serif; font-weight: 500; font-size: clamp(36px, 4vw, 52px); line-height: 1.1; color: #1E2A3A">A room worth sitting in.</h2>
+<section id="start">
+<div class="wrap split" style="align-items:stretch">
+<div class="stack" style="justify-content:center">
+<p class="eyebrow">Getting started</p>
+<h2>Three easy steps. No pressure at any of them.</h2>
+<ol class="steps">
+<li><span class="n">1</span><div><h3>Reach out</h3><p>Book a time online, call, or send a short note. You don't need to explain everything yet.</p></div></li>
+<li><span class="n">2</span><div><h3>A short conversation</h3><p>Ask about insurance, scheduling, or how Eli works. It's a chance to see if the fit feels right.</p></div></li>
+<li><span class="n">3</span><div><h3>Your first session</h3><p>You'll talk about what brings you in and what you'd like to change. Nothing to prepare, no right way to start.</p></div></li>
+</ol>
+<div class="ctas"><a class="btn" href="https://elibranscome.com/m/bookings">Pick a time</a><a class="btn ghost" href="#contact">Send a note instead</a></div>
 </div>
-<p style="margin: 0; flex: 1 1 360px; font-size: 16px; line-height: 1.7">Original paintings, soft chairs, curiosities on every shelf. It feels less like a clinic and more like a friend's well-loved study.</p>
-</div>
-<div style="display: grid; grid-template-columns: repeat(auto-fit, minmax(240px, 1fr)); grid-auto-rows: 260px; gap: 16px">
-<div style="grid-column: span 2; grid-row: span 2; overflow: hidden; border-radius: 8px"><img loading="lazy" class="ph" src="/img/gallery-wall.webp" alt="A wall of framed landscape paintings above two grey armchairs and a lamp" style="display: block; width: 100%; height: 100%; object-fit: cover"></div>
-<div style="overflow: hidden; border-radius: 8px"><img loading="lazy" class="ph" src="/img/rabbit-books.webp" alt="A small iron rabbit figurine sitting on a stack of books" style="display: block; width: 100%; height: 100%; object-fit: cover"></div>
-<div style="overflow: hidden; border-radius: 8px"><img loading="lazy" class="ph" src="/img/chairs-art-wall.webp" alt="Boucle armchairs beside a teal wall with geometric wooden art" style="display: block; width: 100%; height: 100%; object-fit: cover; object-position: 40% 50%"></div>
-<div style="grid-column: span 2; overflow: hidden; border-radius: 8px"><img loading="lazy" class="ph" src="/img/credenza.webp" alt="A vintage rotary phone, ceramic vase, and clock on a teak credenza" style="display: block; width: 100%; height: 100%; object-fit: cover"></div>
+<div class="photo hourglass"><img loading="lazy" src="/img/hourglass.webp" width="1209" height="1178" alt="A carved wooden hourglass on Eli's desk, with the office sofa behind it"></div>
 </div>
 </section>
 
-<section id="sessions" style="background: #EAE3D6">
-<div style="max-width: 1160px; margin: 0 auto; padding: 104px 32px; display: flex; flex-direction: column; gap: 48px">
-<div style="display: flex; flex-direction: column; gap: 16px; max-width: 640px">
-<p style="margin: 0; font-size: 12px; letter-spacing: 0.24em; text-transform: uppercase; color: #7A5624; font-weight: 600">Sessions &amp; insurance</p>
-<h2 style="margin: 0; font-family: 'Cormorant Garamond', serif; font-weight: 500; font-size: clamp(36px, 4vw, 52px); line-height: 1.1; color: #1E2A3A">Simple to start.</h2>
+<section class="sand" id="the-office">
+<div class="wrap">
+<div class="head-row">
+<div class="stack" style="gap:16px"><p class="eyebrow">The office</p><h2>A room worth sitting in.</h2></div>
+<p>Original paintings, soft chairs, curiosities on every shelf. It feels less like a clinic and more like a friend's well-loved study. Just off Baxter Street in Charlotte.</p>
 </div>
-<div style="display: flex; flex-wrap: wrap; gap: 48px">
-<div style="flex: 1 1 280px; display: flex; flex-direction: column; gap: 12px; border-top: 1px solid #1E2A3A; padding-top: 24px">
-<h3 style="margin: 0; font-family: 'Cormorant Garamond', serif; font-size: 28px; font-weight: 600; color: #1E2A3A">In person</h3>
-<p style="margin: 0; font-size: 16px; line-height: 1.7">Eli's preference. 1300 Baxter Street, Suite 251, Charlotte, NC 28204. By appointment.</p>
-<a href="https://maps.google.com/?q=1300+Baxter+Street+251+Charlotte+NC+28204" style="font-size: 15px; font-weight: 600">Get directions →</a>
-</div>
-<div style="flex: 1 1 280px; display: flex; flex-direction: column; gap: 12px; border-top: 1px solid #1E2A3A; padding-top: 24px">
-<h3 style="margin: 0; font-family: 'Cormorant Garamond', serif; font-size: 28px; font-weight: 600; color: #1E2A3A">Online</h3>
-<p style="margin: 0; font-size: 16px; line-height: 1.7">Secure video sessions through a telehealth patient portal, for when getting to the office isn't possible.</p>
-<a href="https://elibranscome.com/m/account" style="font-size: 15px; font-weight: 600">Client portal →</a>
-</div>
-<div style="flex: 1 1 280px; display: flex; flex-direction: column; gap: 12px; border-top: 1px solid #1E2A3A; padding-top: 24px">
-<h3 style="margin: 0; font-family: 'Cormorant Garamond', serif; font-size: 28px; font-weight: 600; color: #1E2A3A">Insurance</h3>
-<p style="margin: 0; font-size: 16px; line-height: 1.7">In-network with Blue Cross Blue Shield &amp; Anthem, Aetna, and UnitedHealthcare. Direct pay welcome. Call the number on your card to check your copay or out-of-network benefits.</p>
-</div>
+<div class="office-grid">
+<div class="photo big"><img loading="lazy" src="/img/gallery-wall.webp" width="1209" height="1219" alt="A wall of framed landscape paintings above two grey armchairs and a bird lamp" style="object-position:50% 40%"></div>
+<div class="photo side"><img loading="lazy" src="/img/chairs-art-wall.webp" width="1209" height="604" alt="Soft boucle armchairs beside a teal wall with geometric wooden art" style="object-position:30% 60%"></div>
 </div>
 </div>
 </section>
 
-<section id="speaking" style="background: #2F4A6D; color: #E9E2D5">
-<div style="max-width: 1160px; margin: 0 auto; padding: 96px 32px; display: flex; flex-wrap: wrap; gap: 56px">
-<div style="flex: 1 1 380px; display: flex; flex-direction: column; gap: 18px">
-<p style="margin: 0; font-size: 12px; letter-spacing: 0.24em; text-transform: uppercase; color: #E2C796; font-weight: 600">Speaking, consulting &amp; teaching</p>
-<h2 style="margin: 0; font-family: 'Cormorant Garamond', serif; font-weight: 500; font-size: clamp(34px, 3.6vw, 48px); line-height: 1.1; color: #F4EFE6">For organizations that want to do better by people.</h2>
-<p style="margin: 0; font-size: 16px; line-height: 1.7">Board-certified continuing education and consultation for corporate, religious, and recovery organizations — plus graduate teaching in counseling.</p>
-<a href="mailto:eli@elibranscome.com?subject=Speaking%20inquiry" style="color: #F4EFE6; font-weight: 600; font-size: 15px">Invite Eli to speak →</a>
-</div>
-<div style="flex: 1 1 260px; display: flex; flex-direction: column; gap: 10px; font-size: 15px; line-height: 1.5">
-<p style="margin: 0 0 6px; font-weight: 600; color: #F4EFE6">Presentations</p>
-<span>Childhood trauma</span><span>Cyber-bullying</span><span>Ethics</span><span>Forgiveness</span><span>HIV, Hep C &amp; substance use disorder</span><span>Diversity, equity &amp; inclusion</span><span>Resilience &amp; post-traumatic growth</span>
-</div>
-<div style="flex: 1 1 220px; display: flex; flex-direction: column; gap: 10px; font-size: 15px; line-height: 1.5">
-<p style="margin: 0 0 6px; font-weight: 600; color: #F4EFE6">Graduate courses</p>
-<span>Multicultural issues &amp; social justice</span><span>Clinical skills &amp; techniques</span><span>Lifespan development</span><span>Career &amp; vocational</span><span>Grief &amp; loss</span><span>Crisis</span>
+<section id="sessions">
+<div class="wrap">
+<div class="head-row"><div class="stack" style="gap:16px"><p class="eyebrow">Sessions &amp; insurance</p><h2>Simple to start.</h2></div></div>
+<div class="trio">
+<div><h3>In person</h3><p>Eli's preference. 1300 Baxter Street, Suite 251, Charlotte, NC 28204. By appointment.</p><a href="https://maps.google.com/?q=1300+Baxter+Street+251+Charlotte+NC+28204">Get directions →</a></div>
+<div><h3>Online</h3><p>Secure video sessions through a telehealth patient portal, for when getting to the office isn't possible.</p><a href="https://elibranscome.com/m/account">Client portal →</a></div>
+<div><h3>Insurance</h3><p>In-network with Blue Cross Blue Shield &amp; Anthem, Aetna, and UnitedHealthcare. Direct pay welcome. Call the number on your card to check your copay or out-of-network benefits.</p></div>
 </div>
 </div>
 </section>
 
-<section id="contact" style="max-width: 1160px; margin: 0 auto; padding: 112px 32px; display: flex; flex-wrap: wrap; gap: 64px">
-<div style="flex: 1 1 400px; display: flex; flex-direction: column; gap: 22px">
-<p style="margin: 0; font-size: 12px; letter-spacing: 0.24em; text-transform: uppercase; color: #7A5624; font-weight: 600">Reach out</p>
-<h2 style="margin: 0; font-family: 'Cormorant Garamond', serif; font-weight: 500; font-size: clamp(40px, 4.4vw, 60px); line-height: 1.05; color: #1E2A3A">The hardest part is saying hello.</h2>
-<p style="margin: 0; font-size: 17px; line-height: 1.7">Book a time online, or send a short note — no need to explain everything yet. Eli will get back to you.</p>
-<div style="display: flex; flex-direction: column; gap: 14px; font-size: 17px; margin-top: 6px">
-<a href="tel:7046611429" style="font-weight: 600; text-decoration: none">(704) 661-1429</a>
-<a href="mailto:eli@elibranscome.com" style="font-weight: 600; text-decoration: none">eli@elibranscome.com</a>
-<span>1300 Baxter Street #251, Charlotte, NC 28204</span>
+<section class="sand" id="faq">
+<div class="wrap">
+<div class="head-row"><div class="stack" style="gap:16px"><p class="eyebrow">Questions</p><h2>Good things to know.</h2></div></div>
+<div class="faq">
+<details><summary>What happens in the first session?<span class="pm" aria-hidden="true"></span></summary><div class="ans">You'll talk about what brings you in, what you'd like to be different, and any questions you have about how counseling works. You don't need to have it all figured out beforehand.</div></details>
+<details><summary>How do I know if Eli is the right fit?<span class="pm" aria-hidden="true"></span></summary><div class="ans">Eli is the first to say he may not be the right counselor for everyone — like shoes, you need a good fit. A phone call or first session is the best way to find out. If it isn't right, that's completely okay.</div></details>
+<details><summary>Do you take my insurance?<span class="pm" aria-hidden="true"></span></summary><div class="ans">Eli is in-network with Blue Cross Blue Shield &amp; Anthem, Aetna, and UnitedHealthcare, and also accepts direct payment. Call the number on your insurance card to check your deductible, copay, or out-of-network reimbursement.</div></details>
+<details><summary>Can we meet online?<span class="pm" aria-hidden="true"></span></summary><div class="ans">Yes. Eli prefers meeting in person, but offers secure video sessions through a telehealth patient portal.</div></details>
+<details><summary>What if I need help right now?<span class="pm" aria-hidden="true"></span></summary><div class="ans">If you're in crisis, call or text <strong>988</strong> (Suicide &amp; Crisis Lifeline) any time, or call 911. You'll also find more numbers on the <a href="https://elibranscome.com/hotlines">hotlines page</a>.</div></details>
 </div>
 </div>
-<form id="note-form" style="flex: 1 1 420px; background: #FBF8F2; border: 1px solid #DCD3C4; border-radius: 12px; padding: 36px; display: flex; flex-direction: column; gap: 18px">
-<label for="n" style="font-size: 14px; font-weight: 600; color: #1E2A3A">Your name</label>
-<input id="n" name="name" type="text" autocomplete="name" style="font: inherit; font-size: 16px; padding: 14px 16px; border: 1px solid #BFB29E; border-radius: 8px; background: #FFFFFF; margin-top: -8px">
-<label for="e" style="font-size: 14px; font-weight: 600; color: #1E2A3A">Email or phone</label>
-<input id="e" name="contact" type="text" autocomplete="email" style="font: inherit; font-size: 16px; padding: 14px 16px; border: 1px solid #BFB29E; border-radius: 8px; background: #FFFFFF; margin-top: -8px">
-<label for="m" style="font-size: 14px; font-weight: 600; color: #1E2A3A">Anything you'd like Eli to know <span style="font-weight: 400; color: #6B6258">(optional)</span></label>
-<textarea id="m" name="message" rows="4" style="font: inherit; font-size: 16px; padding: 14px 16px; border: 1px solid #BFB29E; border-radius: 8px; background: #FFFFFF; margin-top: -8px; resize: vertical"></textarea>
-<button id="send-note" type="button" class="btn" style="font: inherit; font-weight: 600; font-size: 16px; background: #1E2A3A; color: #F4EFE6; border: none; border-radius: 999px; padding: 16px; cursor: pointer; margin-top: 6px">Send a note</button>
-<p style="margin: 0; font-size: 13px; color: #6B6258; line-height: 1.5">Please don't include anything urgent here. If you're in crisis, call or text 988.</p>
+</section>
+
+<section class="speak" id="speaking">
+<div class="wrap split" style="align-items:flex-start">
+<div class="stack" style="gap:18px">
+<p class="eyebrow">Speaking, consulting &amp; teaching</p>
+<h2>For organizations that want to do better by people.</h2>
+<p style="font-size:16px">Board-certified continuing education and consultation for corporate, religious, and recovery organizations — plus graduate teaching in counseling.</p>
+<a href="mailto:eli@elibranscome.com?subject=Speaking%20inquiry">Invite Eli to speak →</a>
+</div>
+<div class="lists">
+<div><b>Presentations</b><ul><li>Childhood trauma</li><li>Cyber-bullying</li><li>Ethics</li><li>Forgiveness</li><li>HIV, Hep C &amp; substance use disorder</li><li>Diversity, equity &amp; inclusion</li><li>Resilience &amp; post-traumatic growth</li></ul></div>
+<div><b>Graduate courses</b><ul><li>Multicultural issues &amp; social justice</li><li>Clinical skills &amp; techniques</li><li>Lifespan development</li><li>Career &amp; vocational</li><li>Grief &amp; loss</li><li>Crisis</li></ul></div>
+</div>
+</div>
+</section>
+
+<section id="contact">
+<div class="wrap split" style="align-items:flex-start">
+<div class="stack">
+<p class="eyebrow">Reach out</p>
+<h2 style="font-size:clamp(40px,4.4vw,60px)">The hardest part is saying hello.</h2>
+<p>Pick up the phone, book a time, or send a short note. Eli will get back to you.</p>
+<div class="direct">
+<a href="tel:7046611429"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" aria-hidden="true"><path d="M5 4h4l2 5-2.5 1.5a11 11 0 0 0 5 5L15 13l5 2v4a2 2 0 0 1-2 2A16 16 0 0 1 3 6a2 2 0 0 1 2-2"/></svg>(704) 661-1429</a>
+<a href="mailto:eli@elibranscome.com"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" aria-hidden="true"><rect x="3" y="5" width="18" height="14" rx="2"/><path d="M3 7l9 6 9-6"/></svg>eli@elibranscome.com</a>
+<a href="https://maps.google.com/?q=1300+Baxter+Street+251+Charlotte+NC+28204"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" aria-hidden="true"><path d="M12 21s-7-6.2-7-11.5A7 7 0 0 1 19 9.5C19 14.8 12 21 12 21z"/><circle cx="12" cy="9.5" r="2.5"/></svg>1300 Baxter Street #251, Charlotte</a>
+</div>
+<div class="photo contact-photo"><img loading="lazy" src="/img/credenza.webp" width="1209" height="604" alt="A vintage rotary telephone, ceramic vase, and clock on a teak credenza in Eli's office" style="object-position:50% 60%"></div>
+</div>
+<form id="note-form" novalidate>
+<h3>Send Eli a note</h3>
+<p class="sub">A few words is plenty. It opens in your email app, ready to send.</p>
+<label for="n">Your name</label>
+<input id="n" name="name" type="text" autocomplete="name">
+<label for="e">Phone or email</label>
+<input id="e" name="contact" type="text" autocomplete="email">
+<label id="pref-l">Best way to reach you</label>
+<div class="pref" role="radiogroup" aria-labelledby="pref-l">
+<label><input type="radio" name="pref" value="Call" checked><span>Call</span></label>
+<label><input type="radio" name="pref" value="Text"><span>Text</span></label>
+<label><input type="radio" name="pref" value="Email"><span>Email</span></label>
+</div>
+<label for="m">Anything you'd like Eli to know <span style="font-weight:400;color:var(--muted)">(optional)</span></label>
+<textarea id="m" name="message" rows="4"></textarea>
+<button id="send-note" class="btn" type="submit">Send a note</button>
+<p class="fine">Please don't share anything urgent here. If you're in crisis, call or text 988.</p>
 </form>
+</div>
 </section>
 
-<footer style="background: #1E2A3A; color: #C9C0B1">
-<div style="max-width: 1160px; margin: 0 auto; padding: 48px 32px; display: flex; flex-wrap: wrap; gap: 24px; justify-content: space-between; align-items: center; font-size: 14px">
-<span style="font-family: 'Cormorant Garamond', serif; font-size: 24px; color: #F4EFE6">Eli Branscome</span>
-<div style="display: flex; flex-wrap: wrap; gap: 24px">
-<a href="https://elibranscome.com/resources-1" style="color: #E9E2D5">Resources</a>
-<a href="https://elibranscome.com/hotlines" style="color: #E9E2D5">Hotlines</a>
-<a href="https://elibranscome.com/blog" style="color: #E9E2D5">Blog</a>
-</div>
-<span>In crisis? Call or text <strong style="color: #F4EFE6">988</strong> · © 2026 Eli Branscome</span>
+</main>
+
+<footer>
+<div class="wrap">
+<span style="font-family:var(--serif);font-size:24px;color:var(--ground)">Eli Branscome</span>
+<div class="links"><a href="https://elibranscome.com/resources-1">Resources</a><a href="https://elibranscome.com/hotlines">Hotlines</a><a href="https://elibranscome.com/blog">Blog</a></div>
+<span>In crisis? Call or text <strong style="color:var(--ground)">988</strong> · © 2026 Eli Branscome</span>
 </div>
 </footer>
 
+<div class="mbar" role="navigation" aria-label="Quick contact">
+<a class="btn ghost" href="tel:7046611429"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" aria-hidden="true"><path d="M5 4h4l2 5-2.5 1.5a11 11 0 0 0 5 5L15 13l5 2v4a2 2 0 0 1-2 2A16 16 0 0 1 3 6a2 2 0 0 1 2-2"/></svg>Call</a>
+<a class="btn" href="https://elibranscome.com/m/bookings">Book a session</a>
 </div>
+
 <script>
-// "Send a note" opens the visitor's email app with their note filled in.
-document.getElementById('send-note').addEventListener('click', function () {
-  var f = document.getElementById('note-form');
+document.getElementById('note-form').addEventListener('submit', function (ev) {
+  ev.preventDefault();
+  var f = ev.target;
   var name = f.name.value.trim(), contact = f.contact.value.trim(), msg = f.message.value.trim();
-  var text = 'Hi Eli,\n\n' + (msg || "I'd like to talk about getting started.") +
-             '\n\n' + (name || '') + (contact ? '\n' + contact : '');
+  var pref = (f.querySelector('input[name=pref]:checked') || {}).value || '';
+  var text = 'Hi Eli,\n\n' + (msg || "I'd like to talk about getting started.") + '\n\n' +
+    (name ? name + '\n' : '') + (contact ? contact + '\n' : '') + (pref ? 'Best way to reach me: ' + pref : '');
   location.href = 'mailto:eli@elibranscome.com?subject=' +
     encodeURIComponent('Hello from ' + (name || 'your website')) + '&body=' + encodeURIComponent(text);
 });
